@@ -1,0 +1,9 @@
+# SQLiteの実データとジャーナル
+workspace.db
+workspace.db-*
+# Javaコンパイル成果物
+out/
+*.class
+.DS_Store
+.env
+*.log
